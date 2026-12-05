@@ -88,7 +88,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-ahmed-mahfouz"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Ahmed Mahfouz's LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ahmedmahfouzln"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Ahmed Mahfouz's LinkedIn"/></a>&nbsp;&nbsp;
   <a href="mailto:ahmedahmedmahfouz1@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Ahmed Mahfouz's Email"/></a>&nbsp;&nbsp;
   <a href="https://wa.me/201022756323"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
