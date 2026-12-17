@@ -14,7 +14,7 @@
 ## 📌 About Me
 - Hi, I'm Ahmed Mahfouz, a Full Stack Software Engineer passionate about building scalable, reliable, and user-focused applications.
 - I started my journey in programming after transitioning from teaching to software engineering, driven by my passion for problem-solving and technology. I enjoy learning computer science fundamentals, improving my problem-solving skills, and building clean, maintainable solutions.
-- Currently, I work as a Full Stack Engineer at Banque Misr within the Digital Payments Tribe - Online Payments Squad, where I contribute to developing backend and frontend solutions for digital payment systems.
+- Currently, I work as a Full Stack Engineer at Banque Misr within the Digital Payment Tribe - Online Payments Squad, where I contribute to developing backend and frontend solutions for digital payment systems.
 
 
 ## 🧠 My Focus Areas
